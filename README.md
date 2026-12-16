@@ -12,7 +12,7 @@
 
 Langlot is an on-device autocomplete & autocorrection SDK for Android, as well as for [all major Apple platforms][Apple].
 
-Langlot suggests words and fixes typos while the user types, and can predict the next word before it's typed. It supports many languages and runs entirely on-device, which means that it's fast, works offline, and never sends what the user types to a server.
+Langlot suggests words, fixes typos, and can predict the next word before it's typed. It supports many languages and runs entirely on-device, which means that it's fast, works offline, and never sends text to a server.
 
 
 
@@ -52,9 +52,7 @@ This package requires a license to be used. You can sign up for a free or paid l
 
 ## Supported Platforms
 
-Langlot requires Android 7.0 (API 24) or later, Java 17, and Kotlin 2.3 or later.
-
-Langlot is also available for all major Apple platforms. See the [Apple repository][Apple] for more information.
+Langlot requires Android 7.0 (API 24) or later, Java 17, and Kotlin 2.3 or later, as well as on [all major Apple platforms][Apple].
 
 
 
@@ -86,11 +84,11 @@ langlot.setLanguage(LanglotLanguage.EnglishUS) { progress ->
 val candidates = langlot.predict("helo")
 ```
 
-Setting a language is also a suspending function, which downloads the language file the first time the language is used. Downloaded languages are stored on the device, and work offline from then on.
+Setting a language is also a suspending function, which downloads the language file the first time the language is used. Downloaded language files are stored on the device and work completely offline.
 
 Each candidate has a `text` and a `backspaceCount`, which is the number of characters to remove before inserting the text. A candidate where `isAutocorrect` is true should be applied automatically when the user ends the word.
 
-Langlot adds the `INTERNET` permission to your app, since it's needed to validate licenses and to download language files. The text that the user types is never sent anywhere.
+Langlot adds the `INTERNET` permission to your app, since it's needed to validate licenses and download language files. The text that the user types is never sent anywhere.
 
 
 
@@ -143,9 +141,7 @@ The [online documentation][Documentation] has a thorough getting-started guide, 
 
 ## Demo App
 
-The `Demo` folder has a demo app that lets you test Langlot. Open the folder in Android Studio to run it.
-
-Note that the demo license only works for the demo's application ID. Use your own license if you change it.
+The `Demo` folder has a demo app that lets you test Langlot. Open the folder in Android Studio to run it. Note that the demo license only works for the demo's application ID. Use your own license if you change it.
 
 
 
