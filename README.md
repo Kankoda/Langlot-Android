@@ -141,7 +141,7 @@ The [online documentation][Documentation] has a thorough getting-started guide, 
 
 ## Demo App
 
-The `Demo` folder has a demo app that lets you test Langlot. Open the folder in Android Studio to run it. Note that the demo license only works for the demo's application ID. Use your own license if you change it.
+The `Demo` folder has a demo app that lets you test Langlot and all supported languages. Open the folder in Android Studio to run it.
 
 
 
